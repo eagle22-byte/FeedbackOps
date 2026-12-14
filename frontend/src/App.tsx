@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://feedbackops.onrender.com";
 
 type Feedback = {
   id: number;
