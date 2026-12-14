@@ -4,8 +4,20 @@ from sqlalchemy.orm import Session
 
 from database import SessionLocal
 from models import Feedback
-
-mcp = FastMCP("FeedbackOps")
+from mcp.server.transport_security import TransportSecuritySettings
+mcp = FastMCP(
+    "FeedbackOps",
+    transport_security=TransportSecuritySettings(
+        enable_dns_rebinding_protection=True,
+        allowed_hosts=[
+            "feedbackops.onrender.com",
+            "feedbackops.onrender.com:*"
+        ],
+        allowed_origins=[
+            "https://feedback-ops-iota.vercel.app"
+        ]
+    )
+)
 
 
 def serialize_feedback(item):
