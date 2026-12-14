@@ -6,7 +6,7 @@ import {
   Command, Filter, LayoutDashboard, Menu, MessageSquare,
   Plus, Search, Sparkles, Trash2, X, Zap, Clock3,
   TrendingUp, CheckCircle2, Activity, Bot, Pencil,
-  MessageCircle, ShieldCheck
+  MessageCircle,
 } from "lucide-react";
 import "./App.css";
 
@@ -503,27 +503,85 @@ function App() {
           </div>
         </section>
 
+        
         <section className="pricing-section section-pad" id="pricing">
-          <div className="pricing-card">
-            <div className="eyebrow"><Sparkles size={14}/> SIMPLE BUSINESS MODEL</div>
-            <h2>Make every insight<br/>count.</h2>
-            <p>One organized place for growing teams to turn customer feedback into meaningful action.</p>
-            <div className="pricing-points">
-              <span><Check size={16}/> Organized customer feedback</span>
-              <span><Check size={16}/> Priority and status tracking</span>
-              <span><Check size={16}/> Claude MCP connectivity</span>
+          <div className="section-heading">
+            <div className="eyebrow">
+              <Sparkles size={14} /> SIMPLE, TRANSPARENT PRICING
             </div>
-            <a href="#dashboard" className="button button-primary">Explore the workspace <ArrowRight size={16}/></a>
-            <small className="pricing-note">Illustrative product pricing can be introduced as the business scales.</small>
+            <h2>
+              Plans that grow<br />
+              with your <span className="gradient-text">business.</span>
+            </h2>
+            <p>
+              Start organizing customer feedback today.
+              Choose a plan that fits your team's needs.
+            </p>
           </div>
-          <div className="pricing-art">
-            <motion.div className="orbit orbit-one" animate={{ rotate: 360 }} transition={{ duration: 30, repeat: Infinity, ease: "linear" }}/>
-            <motion.div className="orbit orbit-two" animate={{ rotate: -360 }} transition={{ duration: 24, repeat: Infinity, ease: "linear" }}/>
-            <div className="pricing-center"><Command size={50}/><strong>FeedbackOps</strong><span>Listen · Organize · Act</span></div>
-            <div className="orbit-chip chip-one"><MessageSquare/> Feedback</div>
-            <div className="orbit-chip chip-two"><Zap/> Action</div>
-            <div className="orbit-chip chip-three"><ShieldCheck/> Progress</div>
+
+          <div className="pricing-grid">
+            <motion.article className="plan-card" whileHover={{ y: -6 }}>
+              <span className="plan-label">STARTER</span>
+              <h3>For small teams</h3>
+              <div className="plan-price">
+                ₹999 <span>/ month</span>
+              </div>
+              <p className="plan-description">
+                A simple starting point for managing customer feedback.
+              </p>
+              <div className="plan-features">
+                <span><Check size={16}/> Centralized feedback management</span>
+                <span><Check size={16}/> Category and priority tracking</span>
+                <span><Check size={16}/> Feedback status management</span>
+              </div>
+              <a href="#dashboard" className="button button-secondary plan-button">
+                Get started <ArrowRight size={16}/>
+              </a>
+            </motion.article>
+
+            <motion.article className="plan-card plan-featured" whileHover={{ y: -6 }}>
+              <span className="popular-badge">MOST POPULAR</span>
+              <span className="plan-label">GROWTH</span>
+              <h3>For growing businesses</h3>
+              <div className="plan-price">
+                ₹2,999 <span>/ month</span>
+              </div>
+              <p className="plan-description">
+                A smarter feedback workflow for growing teams.
+              </p>
+              <div className="plan-features">
+                <span><Check size={16}/> Everything in Starter</span>
+                <span><Check size={16}/> Claude MCP connectivity</span>
+                <span><Check size={16}/> Feedback creation and updates through Claude</span>
+              </div>
+              <a href="#dashboard" className="button button-primary plan-button">
+                Get started <ArrowRight size={16}/>
+              </a>
+            </motion.article>
+
+            <motion.article className="plan-card" whileHover={{ y: -6 }}>
+              <span className="plan-label">BUSINESS</span>
+              <h3>For established teams</h3>
+              <div className="plan-price">
+                ₹7,999 <span>/ month</span>
+              </div>
+              <p className="plan-description">
+                A proposed higher-tier plan for businesses scaling their feedback operations.
+              </p>
+              <div className="plan-features">
+                <span><Check size={16}/> Everything in Growth</span>
+                <span><Check size={16}/> Tailored onboarding</span>
+                <span><Check size={16}/> Priority support (proposed)</span>
+              </div>
+              <a href="#dashboard" className="button button-secondary plan-button">
+                Get started <ArrowRight size={16}/>
+              </a>
+            </motion.article>
           </div>
+
+          <p className="pricing-disclaimer">
+            Proposed launch pricing. Plan limits and premium features are subject to validation.
+          </p>
         </section>
       </main>
 
