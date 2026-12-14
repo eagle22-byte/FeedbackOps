@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+mcp==1.30.0
