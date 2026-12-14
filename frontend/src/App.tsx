@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import {
-  ArrowRight, ArrowUpRight, Check, ChevronDown, CircleHelp,
+  ArrowRight, ArrowUpRight, Check, CircleHelp,
   Command, Filter, LayoutDashboard, Menu, MessageSquare,
   Plus, Search, Sparkles, Trash2, X, Zap, Clock3,
   TrendingUp, CheckCircle2, Activity, Bot, Pencil,
