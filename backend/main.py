@@ -130,4 +130,4 @@ def delete_feedback(
 
 # Mount MCP after the existing API routes.
 # MCP endpoint: /mcp
-app.mount("/", mcp_app)
+app.mount("/mcp", mcp_app)
