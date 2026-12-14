@@ -10,12 +10,17 @@ from typing import Optional
 from database import Base, engine, get_db
 from models import Feedback
 from mcp_server import mcp
-
+from mcp.server.transport_security import TransportSecuritySettings
 
 Base.metadata.create_all(bind=engine)
 
 # Build the MCP application before starting FastAPI.
-mcp_app = mcp.streamable_http_app()
+mcp_app = mcp.streamable_http_app(
+    transport_security=TransportSecuritySettings(
+        allowed_hosts=["feedbackops.onrender.com"],
+        allowed_origins=["https://feedback-ops-iota.vercel.app"]
+    )
+)
 
 
 # Start and stop the MCP session manager with FastAPI.
